@@ -25,9 +25,9 @@ combined_data <- cbind(t, N, D, I)
 
 
 # Testing of significance on raw Data 
-# Here "arima" for ARIMA surrogate 
-# Put "sample" for Random Sampling surrogate
-# Put "red.noise" for Stochastic Red Noise surrogate
+# Here perm.meth="arima" generates ARIMA surrogate 
+# Put perm.meth="sample" for Random Sampling surrogate generation
+# Put perm.meth="red.noise" for Stochastic Red Noise surrogate generation
 
 perm_ews_eg_roll <- perm_rollEWS(
   data = combined_data,
